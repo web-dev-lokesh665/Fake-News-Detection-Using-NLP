@@ -1,0 +1,31 @@
+4.0s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+4.0s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+4.0s 3 0.00s - to python to disable frozen modules.
+4.0s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+4.9s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+4.9s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+4.9s 7 0.00s - to python to disable frozen modules.
+4.9s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.1s 9 Path to dataset files: /kaggle/input/fake-and-real-news-dataset
+56.4s 10 Accuracy: 0.9804008908685968
+56.4s 11 
+56.4s 12 Classification Report:
+56.4s 13 precision    recall  f1-score   support
+56.4s 14 
+56.4s 15 0       0.98      0.98      0.98      4270
+56.4s 16 1       0.98      0.98      0.98      4710
+56.4s 17 
+56.4s 18 accuracy                           0.98      8980
+56.4s 19 macro avg       0.98      0.98      0.98      8980
+56.4s 20 weighted avg       0.98      0.98      0.98      8980
+56.4s 21 
+59.4s 22 /usr/local/lib/python3.11/dist-packages/traitlets/traitlets.py:2915: FutureWarning: --Exporter.preprocessors=["remove_papermill_header.RemovePapermillHeader"] for containers is deprecated in traitlets 5.0. You can pass `--Exporter.preprocessors item` ... multiple times to add items to a list.
+59.4s 23 warn(
+59.5s 24 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+59.8s 25 [NbConvertApp] Writing 30926 bytes to __notebook__.ipynb
+61.5s 26 /usr/local/lib/python3.11/dist-packages/traitlets/traitlets.py:2915: FutureWarning: --Exporter.preprocessors=["nbconvert.preprocessors.ExtractOutputPreprocessor"] for containers is deprecated in traitlets 5.0. You can pass `--Exporter.preprocessors item` ... multiple times to add items to a list.
+61.5s 27 warn(
+61.5s 28 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+62.4s 29 [NbConvertApp] Support files will be in __results___files/
+62.4s 30 [NbConvertApp] Making directory __results___files
+62.4s 31 [NbConvertApp] Writing 288011 bytes to __results__.html
